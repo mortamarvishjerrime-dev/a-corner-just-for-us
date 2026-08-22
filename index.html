@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Corner Just for Us</title>
+
+    <!-- =========================
+         GOOGLE FONTS
+    ========================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Work+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- =========================
+         CSS
+    ========================== -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<!-- =====================================================
+     PASSWORD SCREEN
+====================================================== -->
+
+<div id="passwordScreen" class="password-screen">
+
+    <div class="password-box">
+
+        <span class="eyebrow">
+            A PRIVATE PLACE
+        </span>
+
+        <h1>
+            A Corner<br>
+            Just for Us
+        </h1>
+
+        <p class="password-description">
+            before you come in,<br>
+            tell me the little secret.
+        </p>
+
+        <div class="password-input-wrapper">
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="enter the password"
+                autocomplete="off"
+            >
+
+            <button id="togglePassword">
+                SHOW
+            </button>
+
+        </div>
+
+        <button
+            id="openButton"
+            class="primary-button"
+        >
+            OPEN
+        </button>
+
+        <p
+            id="passwordError"
+            class="error-message"
+        ></p>
+
+        <p class="hint">
+            you know this one.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     FIREBASE LOGIN
+====================================================== -->
+
+<div
+    id="firebaseLogin"
+    class="login-overlay hidden"
+>
+
+    <div class="login-box">
+
+        <button
+            id="closeLogin"
+            class="close-button"
+        >
+            ×
+        </button>
+
+        <span class="eyebrow">
+            PRIVATE CLOUD
+        </span>
+
+        <h2>
+            One more little door.
+        </h2>
+
+        <p>
+            Sign in to save and read letters
+            across your devices.
+        </p>
+
+        <input
+            type="email"
+            id="emailInput"
+            placeholder="email address"
+            autocomplete="email"
+        >
+
+        <input
+            type="password"
+            id="firebasePasswordInput"
+            placeholder="cloud password"
+            autocomplete="current-password"
+        >
+
+        <button
+            id="firebaseLoginButton"
+            class="primary-button"
+        >
+            CONNECT
+        </button>
+
+        <p
+            id="firebaseLoginStatus"
+            class="login-status"
+        ></p>
+
+        <p class="login-note">
+            This is separate from the password
+            used to enter the website.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MAIN WEBSITE
+====================================================== -->
+
+<div
+    id="mainPage"
+    class="hidden"
+>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a
+            href="#home"
+            class="site-logo"
+        >
+            A CORNER JUST FOR US
+        </a>
+
+        <nav>
+
+            <a href="#months">
+                memories
+            </a>
+
+            <a href="#milestones">
+                milestones
+            </a>
+
+            <a href="#letters">
+                letters
+            </a>
+
+            <a href="#future">
+                future us
+            </a>
+
+        </nav>
+
+        <button
+            id="cloudButton"
+            class="cloud-button"
+        >
+            CLOUD
+        </button>
+
+    </header>
+
+
+    <!-- =================================================
+         HERO
+    ================================================== -->
+
+    <main>
+
+        <section
+            id="home"
+            class="hero section"
+        >
+
+            <div class="hero-content">
+
+                <span class="section-number">
+                    00 / OUR PLACE
+                </span>
+
+                <h2>
+                    A little corner<br>
+                    made for <em>us.</em>
+                </h2>
+
+                <p>
+                    A collection of moments, words,
+                    and memories that belong to
+                    the two of us.
+                </p>
+
+                <a
+                    href="#months"
+                    class="text-link"
+                >
+                    ENTER OUR MEMORIES →
+                </a>
+
+            </div>
+
+            <div class="hero-side">
+
+                <div class="vertical-line"></div>
+
+                <span>
+                    EST. WITH LOVE
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             12 MONTHS
+        ================================================== -->
+
+        <section
+            id="months"
+            class="section months-section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        01 / MEMORIES
+                    </span>
+
+                    <h2>
+                        The 12 Months<br>
+                        <em>of Us</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Twelve little chapters.<br>
+                    Twelve pieces of us.
+                </p>
+
+            </div>
+
+            <div
+                id="monthsGrid"
+                class="months-grid"
+            ></div>
+
+        </section>
+
+
+        <!-- =================================================
+             MILESTONES
+        ================================================== -->
+
+        <section
+            id="milestones"
+            class="section milestones-section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        02 / MILESTONES
+                    </span>
+
+                    <h2>
+                        For the moments<br>
+                        <em>that matter.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Some things are meant<br>
+                    to open at the right time.
+                </p>
+
+            </div>
+
+
+            <div class="milestone-grid">
+
+
+                <!-- BIRTHDAY -->
+
+                <article
+                    class="milestone-card"
+                    id="birthdayCard"
+                >
+
+                    <span class="card-label">
+                        AUTOMATIC DATE
+                    </span>
+
+                    <div class="lock-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        For Your Birthday
+                    </h3>
+
+                    <p
+                        id="birthdayStatus"
+                        class="locked-text"
+                    >
+                        waiting for your day...
+                    </p>
+
+                    <div
+                        id="birthdayMessage"
+                        class="hidden milestone-message"
+                    >
+
+                        <p>
+                            Happy Birthday.
+                        </p>
+
+                        <p>
+                            I hope this year brings you
+                            closer to everything you've
+                            been dreaming about.
+                        </p>
+
+                        <span>
+                            — from me, to you
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GRADUATION -->
+
+                <article class="milestone-card">
+
+                    <span class="card-label">
+                        SECRET CODE
+                    </span>
+
+                    <div class="lock-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        For Your Graduation
+                    </h3>
+
+                    <p class="locked-text">
+                        something is waiting here.
+                    </p>
+
+                    <div class="code-form">
+
+                        <input
+                            type="text"
+                            id="graduationCode"
+                            placeholder="secret code"
+                            autocomplete="off"
+                        >
+
+                        <button
+                            id="graduationButton"
+                            class="secondary-button"
+                        >
+                            UNLOCK
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="graduationStatus"
+                        class="unlock-status"
+                    ></p>
+
+                    <div
+                        id="graduationMessage"
+                        class="hidden milestone-message"
+                    >
+
+                        <p>
+                            You did it.
+                        </p>
+
+                        <p>
+                            I'm proud of you and
+                            everything you've worked for.
+                        </p>
+
+                        <span>
+                            — always cheering for you
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BOARD EXAM -->
+
+                <article class="milestone-card">
+
+                    <span class="card-label">
+                        SECRET CODE
+                    </span>
+
+                    <div class="lock-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        For Your Board Exam
+                    </h3>
+
+                    <p class="locked-text">
+                        open this when you're ready.
+                    </p>
+
+                    <div class="code-form">
+
+                        <input
+                            type="text"
+                            id="boardExamCode"
+                            placeholder="secret code"
+                            autocomplete="off"
+                        >
+
+                        <button
+                            id="boardExamButton"
+                            class="secondary-button"
+                        >
+                            UNLOCK
+                        </button>
+
+                    </div>
+
+                    <p
+                        id="boardExamStatus"
+                        class="unlock-status"
+                    ></p>
+
+                    <div
+                        id="boardExamMessage"
+                        class="hidden milestone-message"
+                    >
+
+                        <p>
+                            Whatever happens,
+                            remember how far you've come.
+                        </p>
+
+                        <p>
+                            You worked for this moment.
+                            Be proud of yourself.
+                        </p>
+
+                        <span>
+                            — from me, to you
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LETTERS
+        ================================================== -->
+
+        <section
+            id="letters"
+            class="section letters-section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-number">
+                        03 / LETTERS
+                    </span>
+
+                    <h2>
+                        Letters<br>
+                        <em>for each other.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Words are sometimes the best
+                    way to keep a moment.
+                </p>
+
+            </div>
+
+
+            <div class="letters-grid">
+
+
+                <!-- YOUR LETTER -->
+
+                <article class="letter-card">
+
+                    <span class="card-label">
+                        FROM ME, TO YOU
+                    </span>
+
+                    <h3>
+                        A letter for you.
+                    </h3>
+
+                    <div class="letter-content">
+
+                        <p>
+                            Dear you,
+                        </p>
+
+                        <p>
+                            I made this little place because
+                            some memories deserve somewhere
+                            to stay.
+                        </p>
+
+                        <p>
+                            I hope whenever you come here,
+                            you remember that every little
+                            moment mattered.
+                        </p>
+
+                        <p>
+                            No matter how ordinary a day
+                            seemed, if it was a day with you,
+                            it became something worth keeping.
+                        </p>
+
+                        <p>
+                            — me
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HER LETTER -->
+
+                <article class="letter-card">
+
+                    <span class="card-label">
+                        FROM YOU, TO ME
+                    </span>
+
+                    <h3>
+                        Your little space.
+                    </h3>
+
+                    <p class="letter-description">
+                        Write something here whenever
+                        you feel like leaving a piece
+                        of yourself behind.
+                    </p>
+
+                    <textarea
+                        id="herLetter"
+                        placeholder="write your letter here..."
+                    ></textarea>
+
+                    <div class="letter-actions">
+
+                        <button
+                            id="saveHerLetter"
+                            class="primary-button"
+                        >
+                            SAVE LETTER
+                        </button>
+
+                        <span
+                            id="letterSaveStatus"
+                            class="save-status"
+                        ></span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FUTURE LETTER
+        ================================================== -->
+
+        <section
+            id="future"
+            class="section future-section"
+        >
+
+            <div class="future-container">
+
+                <span class="section-number">
+                    04 / TIME CAPSULE
+                </span>
+
+                <h2>
+                    A Letter<br>
+                    to <em>Future Us.</em>
+                </h2>
+
+                <p id="futureStatus" class="future-status">
+    locked until the right day.
+</p>
+
+<!-- COUNTDOWN TIMER CONTAINER -->
+<div id="countdownTimer" class="countdown-container hidden">
+    <div class="time-block">
+        <span id="countdownDays" class="time-number">00</span>
+        <span class="time-label">DAYS</span>
+    </div>
+    <span class="time-separator">:</span>
+    <div class="time-block">
+        <span id="countdownHours" class="time-number">00</span>
+        <span class="time-label">HOURS</span>
+    </div>
+    <span class="time-separator">:</span>
+    <div class="time-block">
+        <span id="countdownMinutes" class="time-number">00</span>
+        <span class="time-label">MINS</span>
+    </div>
+    <span class="time-separator">:</span>
+    <div class="time-block">
+        <span id="countdownSeconds" class="time-number">00</span>
+        <span class="time-label">SECS</span>
+    </div>
+</div>
+
+                <div
+                    id="futureLetterContent"
+                    class="future-letter-content hidden"
+                ></div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+<!-- =====================================================
+     PHOTO LIGHTBOX MODAL WITH NAVIGATION
+====================================================== -->
+<div id="photoModal" class="modal-overlay hidden" aria-hidden="true">
+    <div class="modal-card">
+        <button id="closeModal" class="modal-close" aria-label="Close modal">×</button>
+        
+        <!-- NAVIGATION ARROWS -->
+        <button id="prevMonth" class="modal-nav prev-nav" aria-label="Previous month">‹</button>
+        <button id="nextMonth" class="modal-nav next-nav" aria-label="Next month">›</button>
+
+        <div id="modalPhoto" class="modal-photo"></div>
+        <div class="modal-info">
+            <h3 id="modalTitle">Month</h3>
+            <p id="modalCaption">Caption goes here...</p>
+        </div>
+    </div>
+</div>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>
+            A corner just for us.
+        </p>
+
+        <span>
+            made with intention.
+        </span>
+
+    </footer>
+
+</div>
+
+
+<!-- =====================================================
+     FIREBASE + APP SCRIPT
+====================================================== -->
+
+<script type="module" src="script.js"></script>
+
+</body>
+
+</html>
